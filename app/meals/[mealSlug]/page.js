@@ -7,3 +7,7 @@ export default async function MealDetailsPage({ params }) {
  </main>
  );
 }
+
+export const metadata = {
+ title: 'All Meals – NextLevel Food',
+};
